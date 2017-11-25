@@ -32,8 +32,15 @@
     "email": "test@test.com",
     "facebook": "test facebook",
     "image": "https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/User-info.svg/1024px-User-info.svg.png",
-    "money": "0",
     "name": "test",
     "userId": "c0bFYZKjDPgDIM3Ku9sywgG3BQ32"
 }
+
+# Link ของ VDO สำหรับการนำเสนอผลงาน
+# Link ของไฟล์ APK
+# ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
+### ผลการทดสอบ
+#### ![](https://www.picz.in.th/image/dxPSOz)
+
+
 
