@@ -24,6 +24,16 @@
 # APIs ที่ใช้งานประกอบไปด้วย
 ### URL 
 * https://eatalldaydb.firebaseio.com
-### Example parameter
+### Ex. Parameter
 #### https://eatalldaydb.firebaseio.com/user/c0bFYZKjDPgDIM3Ku9sywgG3BQ32.json
+### Ex. Response
+#### {
+    "description": "Eat all day.",
+    "email": "test@test.com",
+    "facebook": "test facebook",
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/c/ce/User-info.svg/1024px-User-info.svg.png",
+    "money": "0",
+    "name": "test",
+    "userId": "c0bFYZKjDPgDIM3Ku9sywgG3BQ32"
+}
 
