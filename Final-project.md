@@ -22,5 +22,8 @@
 * หน้าแก้ไขข้อมูลรายการอาหาร
 
 # APIs ที่ใช้งานประกอบไปด้วย
-### URL
+### URL 
+* https://eatalldaydb.firebaseio.com
+### Example parameter
+#### https://eatalldaydb.firebaseio.com/user/c0bFYZKjDPgDIM3Ku9sywgG3BQ32.json
 
