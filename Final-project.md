@@ -15,17 +15,17 @@
 ### Theme ของ Application จะเป็นโทนขาวเทา เหตุผลคือ จะทำให้ตัวรูปภาพของอาหารดูชัดเจนและสีของรูปภาพจะช่วยทำให้ Application ดูมีสีสันสวยงามมากยิ่งขึ้น
 <img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251254_1669040913148199_752730506_o.png?alt=media&token=3cbe738e-c526-4e3d-83c1-d78047ef9414" width="20%">
 * หน้าลงชื่อเข้าใช้บริการ
-<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251187_1669040919814865_1792852445_o.png?alt=media&token=43174ea9-96c2-4105-8b32-189aa02ceba6" width="20%">
+<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251187_1669040919814865_1792852445_o.png?alt=media&token=43174ea9-96c2-4105-8b32-189aa02ceba6" width="15%">
 * หน้าสมัครสมาชิก
-<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251137_1669040776481546_1044617004_o.png?alt=media&token=15a9e1d0-22aa-4bc6-8184-b75335a815fe" width="20%">
+<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251137_1669040776481546_1044617004_o.png?alt=media&token=15a9e1d0-22aa-4bc6-8184-b75335a815fe" width="15%">
 * หน้ากระดานแสดงประวัติส่วนตัวกับแสดงประวัติการสุ่มรายการอาหาร
-<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251045_1669040903148200_1838101849_o%20-%20Copy.png?alt=media&token=36fc2487-a415-474c-af9a-5ed455dd2167" width="20%">
+<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251045_1669040903148200_1838101849_o%20-%20Copy.png?alt=media&token=36fc2487-a415-474c-af9a-5ed455dd2167" width="15%">
 * หน้าห้องครัว
-<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24250873_1669040833148207_2004273796_o%20-%20Copy.png?alt=media&token=05357c2f-be8d-4f54-aa53-c9711bc044f3" width="20%">
+<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24250873_1669040833148207_2004273796_o%20-%20Copy.png?alt=media&token=05357c2f-be8d-4f54-aa53-c9711bc044f3" width="15%">
 * หน้าสุ่มรายการอาหาร
-<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24281546_1669040829814874_1990668072_o.png?alt=media&token=47a8afcf-d93c-4673-8bb5-1a3f025af382" width="20%">
+<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24281546_1669040829814874_1990668072_o.png?alt=media&token=47a8afcf-d93c-4673-8bb5-1a3f025af382" width="15%">
 * หน้าเลือกรายการอาหารก่อนทำการสุ่ม
-<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24271459_1669040883148202_1458620174_o.png?alt=media&token=fbb0cb98-03e1-42a8-8410-cfdbee6200cb" width="20%">
+<img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24271459_1669040883148202_1458620174_o.png?alt=media&token=fbb0cb98-03e1-42a8-8410-cfdbee6200cb" width="15%">
 * หน้าแก้ไขข้อมูลรายการอาหาร
 
 # APIs ที่ใช้งานประกอบไปด้วย
