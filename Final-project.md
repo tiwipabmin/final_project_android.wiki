@@ -24,9 +24,10 @@
 # APIs ที่ใช้งานประกอบไปด้วย
 ### URL 
 * https://eatalldaydb.firebaseio.com
-### Ex. Parameter
+### GET
+### Ex. User request
 #### https://eatalldaydb.firebaseio.com/user/c0bFYZKjDPgDIM3Ku9sywgG3BQ32.json
-### Ex. Response
+### Ex. User response
 #### {
     "description": "Eat all day.",
     "email": "test@test.com",
@@ -35,7 +36,36 @@
     "name": "test",
     "userId": "c0bFYZKjDPgDIM3Ku9sywgG3BQ32"
 }
-
+### Ex. Food request
+#### https://eatalldaydb.firebaseio.com/food/-L-Bn6cpSV66763E_FJy.json
+### Ex. Food response
+### {
+    "amount": 1,
+    "cost": 40,
+    "currency": "บาท",
+    "description": "",
+    "id": "-L-Bn6cpSV66763E_FJy",
+    "image": "https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/menuImages%2F-L-Bn6cpSV66763E_FJy?alt=media&token=aabd31c8-7a65-4bd9-b376-1116795042d0",
+    "name": "ส้มตำปูปลาร้า",
+    "unit": "จาน",
+    "userId": "1647066165345674"
+}
+### Ex. History request
+#### https://eatalldaydb.firebaseio.com/history/-L-AFzhdbRV0dF_RlzSl.json
+### Ex. History response
+### {
+    "amount": 1,
+    "cost": 50,
+    "currency": "บาท",
+    "date": "30/11/2017 11:51 AM",
+    "foodImage": "https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/menuImages%2F-L-AFGz18fHPX9lBAKIs?alt=media&token=678d1927-006c-43a1-a379-caa0a2174c21",
+    "foodName": "ส้มตำปูปลาร้า.",
+    "hisId": "-L-AFzhdbRV0dF_RlzSl",
+    "historyName": "เลือกไม่ถูกเลยอะ.",
+    "type": "food",
+    "unit": "จาน",
+    "userId": "1647066165345674"
+}
 # Link ของ VDO สำหรับการนำเสนอผลงาน
 # Link ของไฟล์ APK
 # ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
