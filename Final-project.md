@@ -66,6 +66,20 @@
     "unit": "จาน",
     "userId": "1647066165345674"
 }
+### DELETE
+#### Ex. User request
+##### https://eatalldaydb.firebaseio.com/user/jg3LhEDBbXXF96QwjAmzUduK11j1.json
+#### Ex. User response
+##### null
+#### Ex. Food request
+##### https://eatalldaydb.firebaseio.com/food/-L-Bn6cpSV66763E_FJy.json
+#### Ex. Food response
+##### null
+#### Ex. History request
+##### https://eatalldaydb.firebaseio.com/history/-L-AFzhdbRV0dF_RlzSl.json
+#### Ex. History response
+##### null
+### 
 # Link ของ VDO สำหรับการนำเสนอผลงาน
 # Link ของไฟล์ APK
 # ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
