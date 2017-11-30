@@ -36,10 +36,10 @@
     "name": "test",
     "userId": "c0bFYZKjDPgDIM3Ku9sywgG3BQ32"
 }
-### Ex. Food request
-#### https://eatalldaydb.firebaseio.com/food/-L-Bn6cpSV66763E_FJy.json
-### Ex. Food response
-### {
+#### Ex. Food request
+##### https://eatalldaydb.firebaseio.com/food/-L-Bn6cpSV66763E_FJy.json
+#### Ex. Food response
+#### {
     "amount": 1,
     "cost": 40,
     "currency": "บาท",
@@ -50,10 +50,10 @@
     "unit": "จาน",
     "userId": "1647066165345674"
 }
-### Ex. History request
-#### https://eatalldaydb.firebaseio.com/history/-L-AFzhdbRV0dF_RlzSl.json
-### Ex. History response
-### {
+#### Ex. History request
+##### https://eatalldaydb.firebaseio.com/history/-L-AFzhdbRV0dF_RlzSl.json
+#### Ex. History response
+##### {
     "amount": 1,
     "cost": 50,
     "currency": "บาท",
