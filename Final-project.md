@@ -70,7 +70,7 @@
 # Link ของไฟล์ APK
 # ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
 ### ผลการทดสอบ
-<img src="https://www.picz.in.th/image/db2Ty2" width="100">
+<img src="https://www.picz.in.th/images/2017/11/30/testing-result-v2.png" width="100">
 
 
 
