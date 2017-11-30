@@ -70,6 +70,7 @@
 }
 # Link ของ VDO สำหรับการนำเสนอผลงาน
 # Link ของไฟล์ APK
+## https://github.com/tiwipabmin/final_project_android/blob/master/EatAllDay/app/release/app-release.apk
 # ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
 ### ผลการทดสอบ
 <img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/testing%20result%20v3.PNG?alt=media&token=3d8b063d-bac2-4b39-8054-99e8017b5fb9">
