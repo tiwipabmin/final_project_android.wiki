@@ -40,7 +40,7 @@
 # Link ของไฟล์ APK
 # ชุดการทดสอบว่าผลการทดสอบเป็นอย่างไรบ้าง ?
 ### ผลการทดสอบ
-#### https://www.picz.in.th/image/dxPSOz
+#### https://www.picz.in.th/image/db2Ty2
 
 
 
