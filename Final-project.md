@@ -13,9 +13,8 @@
 
 # การออกแบบหน้าจอ หรือ User Interface ในแต่ละหน้าของ Application
 ### Theme ของ Application จะเป็นโทนขาวเทา เหตุผลคือ จะทำให้ตัวรูปภาพของอาหารดูชัดเจนและสีของรูปภาพจะช่วยทำให้ Application ดูมีสีสันสวยงามมากยิ่งขึ้น
-* หน้าลงชื่อเข้าใช้บริการ
+* หน้าลงชื่อเข้าใช้บริการ * หน้าสมัครสมาชิก
 <img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251254_1669040913148199_752730506_o.png?alt=media&token=3cbe738e-c526-4e3d-83c1-d78047ef9414" width="20%">
-* หน้าสมัครสมาชิก
 <img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251187_1669040919814865_1792852445_o.png?alt=media&token=43174ea9-96c2-4105-8b32-189aa02ceba6" width="20%">
 * หน้ากระดานแสดงประวัติส่วนตัวกับแสดงประวัติการสุ่มรายการอาหาร
 <img src="https://firebasestorage.googleapis.com/v0/b/eatalldaydb.appspot.com/o/24251137_1669040776481546_1044617004_o.png?alt=media&token=15a9e1d0-22aa-4bc6-8184-b75335a815fe" width="20%">
