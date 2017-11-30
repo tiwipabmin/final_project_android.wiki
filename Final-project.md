@@ -25,10 +25,10 @@
 ### URL 
 * https://eatalldaydb.firebaseio.com
 ### GET
-### Ex. User request
-#### https://eatalldaydb.firebaseio.com/user/c0bFYZKjDPgDIM3Ku9sywgG3BQ32.json
-### Ex. User response
-#### {
+#### Ex. User request
+##### https://eatalldaydb.firebaseio.com/user/c0bFYZKjDPgDIM3Ku9sywgG3BQ32.json
+#### Ex. User response
+##### {
     "description": "Eat all day.",
     "email": "test@test.com",
     "facebook": "test facebook",
