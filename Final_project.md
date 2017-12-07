@@ -70,9 +70,7 @@
 }
 ### Facebook Login API
 * ใช้ในการ Login ด้วย Facebook Account และดึงข้อมูลของ User
-loginButton.setReadPermissions("email", "public_profile", "user_photos");
-
-        loginButton.registerCallback(mCallbackManager, new FacebookCallback<LoginResult>() {
+loginButton.registerCallback(mCallbackManager, new FacebookCallback<LoginResult>() {
             @Override
             public void onSuccess(LoginResult loginResult) {
                 connectionWithFacebook();
