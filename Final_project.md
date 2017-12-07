@@ -68,6 +68,28 @@
     "unit": "จาน",
     "userId": "1647066165345674"
 }
+### Facebook Login API
+* ใช้ในการ Login ด้วย Facebook Account และดึงข้อมูลของ User
+loginButton.setReadPermissions("email", "public_profile", "user_photos");
+
+        loginButton.registerCallback(mCallbackManager, new FacebookCallback<LoginResult>() {
+            @Override
+            public void onSuccess(LoginResult loginResult) {
+                connectionWithFacebook();
+            }
+
+            @Override
+            public void onCancel() {
+                Toast.makeText(SignInActivity.this, "onCancel", Toast.LENGTH_SHORT).show();
+            }
+
+            @Override
+            public void onError(FacebookException exception) {
+                LoginManager.getInstance().logOut();
+                Toast.makeText(SignInActivity.this, String.valueOf(exception), Toast.LENGTH_SHORT).show();
+
+            }
+        });
 # Link ของ VDO สำหรับการนำเสนอผลงาน
 ## https://www.youtube.com/watch?v=cG95q8CRdhY&t=27s
 # Link ของไฟล์ APK
